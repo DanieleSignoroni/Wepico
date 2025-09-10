@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<customization>
+	<formcustomization customizePosition="ELEMENT"
+		customizeName="1" elementAD="NumeroColli">
+		<!-- CUST_ADD </td> -->
+			<td valign="top">
+				<label classHdr="YReportDdtBollaBatch"
+					classAD="TotalePezzi"></label>
+			</td>
+			<td valign="top">
+				<textinput name="TotalePezzi"
+					classAD="TotalePezzi" />
+				<!-- CUST_START_REM -->
+			</td>
+		<!-- CUST_END_REM -->
+	</formcustomization>
+</customization>

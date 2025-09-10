@@ -1,0 +1,3 @@
+    INSERT INTO <SCH>REPLACEMENT (ORIGINAL_NAME,REPLACING_NAME,TYPE,DISABLED) VALUES ('it/thera/thip/base/comuniVenAcq/ComuniStampaBollaOL.js', 'it/wepico/thip/base/comuniVenAcq/YComuniStampaBollaOL.js', '2', 'N');
+    INSERT INTO <SCH>REPLACEMENT (ORIGINAL_NAME,REPLACING_NAME,TYPE,DISABLED) VALUES ('it.thera.thip.vendite.documentoVE.ReportDdtBollaBatch', 'it.wepico.thip.vendite.documentoVE.YReportDdtBollaBatch', '0', 'N');
+    INSERT INTO <SCH>REPLACEMENT (ORIGINAL_NAME,REPLACING_NAME,TYPE,DISABLED) VALUES ('ReportDdtBollaBatch','YReportDdtBollaBatch','1','N');
