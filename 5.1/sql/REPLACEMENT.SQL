@@ -1,3 +1,8 @@
     INSERT INTO <SCH>REPLACEMENT (ORIGINAL_NAME,REPLACING_NAME,TYPE,DISABLED) VALUES ('it/thera/thip/base/comuniVenAcq/ComuniStampaBollaOL.js', 'it/wepico/thip/base/comuniVenAcq/YComuniStampaBollaOL.js', '2', 'N');
     INSERT INTO <SCH>REPLACEMENT (ORIGINAL_NAME,REPLACING_NAME,TYPE,DISABLED) VALUES ('it.thera.thip.vendite.documentoVE.ReportDdtBollaBatch', 'it.wepico.thip.vendite.documentoVE.YReportDdtBollaBatch', '0', 'N');
     INSERT INTO <SCH>REPLACEMENT (ORIGINAL_NAME,REPLACING_NAME,TYPE,DISABLED) VALUES ('ReportDdtBollaBatch','YReportDdtBollaBatch','1','N');
+    INSERT INTO <SCH>REPLACEMENT (ORIGINAL_NAME,REPLACING_NAME,TYPE,DISABLED) VALUES ('it.thera.thip.vendite.ordineVE.OrdineVenditaRigaPrm', 'it.wepico.thip.vendite.ordineVE.YOrdineVenditaRigaPrm', '0', 'N');
+    INSERT INTO <SCH>REPLACEMENT (ORIGINAL_NAME,REPLACING_NAME,TYPE,DISABLED) VALUES ('it.thera.thip.vendite.ordineVE.web.OrdineVenditaRigaPrmDataCollector', 'it.wepico.thip.vendite.ordineVE.web.YOrdineVenditaRigaPrmDataCollector', '0', 'N');
+    INSERT INTO <SCH>REPLACEMENT (ORIGINAL_NAME,REPLACING_NAME,TYPE,DISABLED) VALUES ('it.thera.thip.base.comuniVenAcq.web.RecuperaDatiVendita', 'it.wepico.thip.base.comuniVenAcq.web.YRecuperaDatiVendita', '0', 'N');
+    INSERT INTO <SCH>REPLACEMENT (ORIGINAL_NAME,REPLACING_NAME,TYPE,DISABLED) VALUES ('/it/thera/thip/base/comuniVenAcq/ThipPersRecuperaDatiVendita.jsp', 'it/wepico/thip/base/comuniVenAcq/YThipPersRecuperaDatiVendita.jsp', '2', 'N');
+    INSERT INTO <SCH>REPLACEMENT (ORIGINAL_NAME,REPLACING_NAME,TYPE,DISABLED) VALUES ('it.thera.thip.base.comuniVenAcq.web.CondizioniDiVenditaWeb', 'it.wepico.thip.base.comuniVenAcq.web.YCondizioniDiVenditaWeb', '0', 'N');
