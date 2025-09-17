@@ -16,7 +16,7 @@ import it.wepico.thip.vendite.ordineVE.YOrdineVenditaRigaPrm;
 /*
  * Revisions:
  * Number   Date        Owner    Description
- * 71XXX    16/09/2025  DSSOF3   Prima stesura
+ * 72124    16/09/2025  DSSOF3   Prima stesura
  */
 
 public class YOrdineVenditaRigaPrmDataCollector extends OrdineVenditaRigaPrmDataCollector {

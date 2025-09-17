@@ -39,18 +39,23 @@ public class YRecuperaDatiVendita extends RecuperaDatiVendita {
 	protected void modificaCondizioniDiVenditaPers(CondizioniDiVendita condVen, ServletEnvironment se)
 			throws Exception {
 		super.modificaCondizioniDiVenditaPers(condVen, se);
+		boolean isForzaLstAlt = getStringParameter(se.getRequest(), "ForzaRecuperoPrezzoListinoAlternativo")
+				 != null ? (getStringParameter(se.getRequest(), "ForzaRecuperoPrezzoListinoAlternativo").equals("Y") ? true : false) : false;
 		if(condVen.getCliente() != null && condVen.getCliente().getListinoAlternativo() != null
 				&& condVen.getPrezzo() != null) {
 			BigDecimal prezzo = condVen.getPrezzoAlNettoSconti();
 			CondizioniDiVenditaParams condVenParams = cdvParams(se);
 			condVenParams.setIdListinoParam(condVen.getCliente().getIdListinoAlternativo());
 			condVen = RicercaCondizioniDiVendita.getCondizioniVendita(condVenParams);
-			if (condVen != null) {
+			if (condVen != null && !isForzaLstAlt) {
 				BigDecimal prezzoListinoAlternativo = condVen.getPrezzoAlNettoSconti();
 				if(prezzoListinoAlternativo != null && prezzoListinoAlternativo.compareTo(prezzo) < 0) {
 					YCondizioniDiVenditaWeb cdaw = (YCondizioniDiVenditaWeb) se.getRequest().getAttribute("DATI_VENDITA_WEB");
 					cdaw.setAvvisaPrezzoListinoAlt(true);
 				}
+			}else if(condVen != null && isForzaLstAlt) {
+				YCondizioniDiVenditaWeb cdaw = (YCondizioniDiVenditaWeb) se.getRequest().getAttribute("DATI_VENDITA_WEB");
+				cdaw.setCondizioniDiVendita(condVen);
 			}
 		}
 	}
